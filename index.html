@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Will You Be My Valentine?</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      margin: 0;
+      height: 100vh;
+      background: 
+        linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+        url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e");
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-align: center;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(8px);
+      border-radius: 20px;
+      padding: 30px;
+      max-width: 420px;
+      max-height: 80vh;
+      overflow-y: auto;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    h1 {
+      font-size: 2.3rem;
+      margin-bottom: 15px;
+      color: #ffffff;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+    }
+
+    p {
+      font-size: 1.05rem;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+
+    .heart {
+      font-size: 3rem;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+      100% { transform: scale(1); }
+    }
+
+    .buttons {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+      margin-top: 15px;
+    }
+
+    button {
+      border: none;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 30px;
+      font-size: 1rem;
+      cursor: pointer;
+    }
+
+    .yes-btn {
+      background: #ff5e8e;
+    }
+
+    .no-btn {
+      background: #5e7cff;
+    }
+
+    /* MODAL */
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-content {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      max-width: 300px;
+      text-align: center;
+    }
+
+    .modal-content img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .modal-content p {
+      color: black;
+      font-weight: 600;
+      margin: 10px 0 15px;
+    }
+
+    .try-btn {
+      background: #ff5e8e;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="heart">❤️</div>
+
+    <h1>Will you be my Valentine?</h1>
+
+    <p>
+      From the moment you became a part of my life, everything around me started to feel different in the best way possible. The smallest moments began to matter more, the quiet days felt less lonely, and even the chaos felt easier to face knowing you were there.
+
+      <br><br>
+      You already know how much you mean to me, but today I want to say it out loud, clearly, from my heart. You’re not just a part of my life… you are my whole world. Every dream I see, every plan I make, somehow starts and ends with you.
+
+Kabhi kabar mai dumb hojata hu, I know 😅 but one thing I’m never confused about is us. Ik tu hamesha saath rehti hai, through my moods, my silence, my chaos — and that’s what makes you so special to me.
+      
+      
+      With you, every smile feels more genuine, every memory feels more special, and every day feels like something worth looking forward to.
+
+      <br><br>
+      All I want is to give you my 100% — my love, my care, my loyalty, my everything. In this special moment, I don’t just want you for now or someday… I want you to be my forever, till death. I never want us to become strangers, not in this life, not in any other.
+
+Aur tujhe toh already mlm 😉 mai toh hu — Emraan Hashmi 😜
+Mai toh hamesha romantic rahunga tere liye, because you deserve that kind of love… the kind that never fades, never gives up.
+
+So today, with all my heart, I’m asking you —
+will you be mine forever?
+Will you walk this life with me, hand in hand, heart to heart, always? 💍❤️
+      
+      This Valentine’s Day isn’t just about flowers or gifts. It’s about choosing you, appreciating you, and celebrating the connection we share. So with all my heart… will you be my Valentine? ❤️🌊
+    </p>
+
+    <div class="buttons">
+      <button class="yes-btn" onclick="yesClick()">Yes 💕</button>
+      <button class="no-btn" onclick="showModal()">No 😢</button>
+    </div>
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <img src="https://pbs.twimg.com/media/GlScl_mbYAAzLIf.jpg">
+      <p>YES KR KADDU WARNA MARRI JAYEGIIIIIII!!!! 😭</p>
+      <button class="try-btn" onclick="closeModal()">Try Again 💖</button>
+    </div>
+  </div>
+
+  <script>
+  function yesClick() {
+    window.location.href = "yes.html";
+  }
+  function showModal() {
+    document.getElementById("modal").style.display = "flex";
+  }
+  function closeModal() {
+    document.getElementById("modal").style.display = "none";
+  }
+</script>
+
+
+</body>
+</html>
